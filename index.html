@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lyzed Lab — Inteligencia Arquitectónica</title>
+  <meta name="description" content="Lyzed Lab lleva inteligencia impulsada por IA a tus flujos de trabajo empresariales. Automatiza decisiones, descubre insights y opera a velocidad de máquina." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="nav" aria-label="Main navigation">
+    <a href="#" class="nav__logo" id="nav-logo">
+      <span class="nav__logo-dot"></span>
+      Lyzed Lab
+    </a>
+    <ul class="nav__links" id="nav-links">
+      <li><a href="#features">Características</a></li>
+      <li><a href="#how-it-works">Cómo Funciona</a></li>
+      <li><a href="#results">Resultados</a></li>
+      <li><a href="#testimonials">Clientes</a></li>
+    </ul>
+    <div class="nav__cta">
+      <a href="#contact" class="btn btn--primary" id="nav-get-started">Comenzar →</a>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section class="hero" id="hero" aria-label="Hero">
+    <div class="hero__bg-glow" aria-hidden="true"></div>
+
+    <div class="hero__content reveal">
+      <div class="hero__tag">
+        <span class="label-sm">⬡ Inteligencia Arquitectónica</span>
+      </div>
+
+      <h1 class="display-lg hero__title">
+        <span>Inteligencia</span>
+        <span class="hero__title-gradient">diseñada para</span>
+        <span class="hero__title-gradient">moverse más rápido.</span>
+      </h1>
+
+      <p class="hero__subtitle">
+        Lyzed Lab fusiona IA de última generación con tus datos operativos — transformando señales en bruto en acciones decisivas antes de que tu competencia escriba el prompt.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary" id="hero-cta-primary">Solicitar Acceso Anticipado</a>
+        <a href="#how-it-works" class="btn btn--secondary" id="hero-cta-secondary">Ver Cómo Funciona</a>
+      </div>
+
+      <div class="hero__pulse-zone">
+        <div class="ai-pulse-wrapper">
+          <span class="ai-pulse-label">Procesamiento IA Activo</span>
+          <div class="ai-pulse" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Visual — Floating Dashboard Cards -->
+    <div class="hero__visual" aria-hidden="true">
+      <div class="hero__card-container">
+
+        <!-- Main Metric Card -->
+        <div class="metric-card metric-card--main">
+          <span class="label-sm">Inteligencia de Ingresos</span>
+          <div class="metric-card__value">+284%</div>
+
+          <div class="metric-card__bar-group" id="hero-bars">
+            <div>
+              <div class="metric-bar__row">
+                <span class="label-sm">T1 Previsión</span>
+                <span class="label-sm" style="color: var(--primary);">$2.4M</span>
+              </div>
+              <div class="metric-bar">
+                <div class="metric-bar__fill" style="width: 78%; animation-delay: 0.2s;"></div>
+              </div>
+            </div>
+            <div>
+              <div class="metric-bar__row">
+                <span class="label-sm">T2 Proyección</span>
+                <span class="label-sm" style="color: var(--primary);">$4.1M</span>
+              </div>
+              <div class="metric-bar">
+                <div class="metric-bar__fill" style="width: 92%; animation-delay: 0.5s;"></div>
+              </div>
+            </div>
+            <div>
+              <div class="metric-bar__row">
+                <span class="label-sm">Objetivo Anual</span>
+                <span class="label-sm" style="color: var(--primary);">$12M</span>
+              </div>
+              <div class="metric-bar">
+                <div class="metric-bar__fill" style="width: 55%; animation-delay: 0.8s;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating card 1 -->
+        <div class="metric-card metric-card--floating-1">
+          <span class="label-sm">Anomalías</span>
+          <div class="metric-card__value" style="font-size:1.5rem;">0</div>
+          <div style="display:flex; align-items:center; gap:0.375rem;">
+            <span style="font-size:0.75rem; color: #28c840;">✓ Todo en orden</span>
+          </div>
+        </div>
+
+        <!-- Floating card 2 -->
+        <div class="metric-card metric-card--floating-2">
+          <span class="label-sm">Decisiones / hr</span>
+          <div class="metric-card__value" style="font-size:1.5rem; color: var(--primary);">1.847</div>
+          <span style="font-size:0.75rem; color: var(--on-surface-variant);">↑ 23% vs última hora</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STATS ROW
+       ============================================================ -->
+  <div class="stats-section" id="results">
+    <div class="stats-inner">
+      <div class="stat-item reveal">
+        <span class="stat-item__value" data-target="284">0%</span>
+        <span class="label-sm">Mejora media de ROI</span>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-item__value" data-target="50">0ms</span>
+        <span class="label-sm">Latencia media de inferencia</span>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-item__value">99.97%</span>
+        <span class="label-sm">SLA de disponibilidad</span>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-item__value">340+</span>
+        <span class="label-sm">Clientes empresariales</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       FEATURES
+       ============================================================ -->
+  <section class="section" id="features" aria-label="Características">
+    <div class="section__header reveal">
+      <span class="label-sm">Qué Construimos</span>
+      <h2 class="headline-md">Tu capa operativa,<br>rediseñada en torno a la inteligencia.</h2>
+    </div>
+
+    <div class="features-grid">
+
+      <!-- Wide feature -->
+      <article class="feature-card feature-card--wide reveal" id="feature-autonomous">
+        <div class="feature-card__icon">⚡</div>
+        <div class="feature-card__body">
+          <div class="feature-card__badge">
+            <span class="label-sm" style="color: var(--primary);">Motor Principal</span>
+          </div>
+          <h3 class="headline-sm">Motor de Decisión Autónomo</h3>
+          <p class="body-lg">
+            Nuestro runtime de inferencia analiza miles de flujos de datos simultáneos, identifica patrones que escapan a la cognición humana y desencadena acciones en milisegundos. Sin dashboards que revisar. Sin alertas que atender. El sistema opera solo.
+          </p>
+          <a href="#contact" class="btn btn--tertiary" id="feature-autonomous-cta" style="padding-left:0; width:fit-content;">Explorar el Motor →</a>
+        </div>
+      </article>
+
+      <!-- Standard features -->
+      <article class="feature-card reveal" id="feature-forecast">
+        <div class="feature-card__icon">📡</div>
+        <div class="feature-card__body">
+          <h3 class="headline-sm">Previsión Predictiva</h3>
+          <p class="body-lg">Previsiones de demanda, churn e ingresos con un horizonte de 90 días — actualizadas en tiempo real a medida que cambian tus datos.</p>
+        </div>
+      </article>
+
+      <article class="feature-card reveal" id="feature-integrations">
+        <div class="feature-card__icon">🔗</div>
+        <div class="feature-card__body">
+          <h3 class="headline-sm">Integración Sin Fricción</h3>
+          <p class="body-lg">Se conecta a tu stack existente — CRMs, ERPs, data warehouses — en menos de 30 minutos mediante conectores preconstruidos.</p>
+        </div>
+      </article>
+
+      <article class="feature-card reveal" id="feature-compliance">
+        <div class="feature-card__icon">🛡</div>
+        <div class="feature-card__body">
+          <h3 class="headline-sm">IA Explicable y Cumplida</h3>
+          <p class="body-lg">Cada decisión incluye un rastro de auditoría y una justificación en lenguaje natural. Certificación SOC 2 Tipo II. Nativo RGPD.</p>
+        </div>
+      </article>
+
+      <article class="feature-card reveal" id="feature-custom">
+        <div class="feature-card__icon">🧠</div>
+        <div class="feature-card__body">
+          <h3 class="headline-sm">Entrenamiento de Modelos a Medida</h3>
+          <p class="body-lg">Despliega modelos específicos de dominio ajustados con tus datos propietarios. Tu propiedad intelectual siempre es tuya — privada y cifrada.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       HOW IT WORKS
+       ============================================================ -->
+  <section class="section" id="how-it-works" aria-label="Cómo funciona">
+    <div class="section__header reveal">
+      <span class="label-sm">El Proceso</span>
+      <h2 class="headline-md">De datos brutos a acción<br>decisiva en cuatro pasos.</h2>
+    </div>
+
+    <div class="how-it-works">
+      <!-- Steps -->
+      <div class="steps-list">
+        <div class="step reveal">
+          <div class="step__number">01</div>
+          <div class="step__content">
+            <h3 class="headline-sm">Conecta tus Fuentes</h3>
+            <p class="body-lg">Vincula tus bases de datos, APIs y herramientas SaaS. Nuestra capa de ingesta normaliza todo automáticamente.</p>
+          </div>
+        </div>
+
+        <div class="step reveal">
+          <div class="step__number">02</div>
+          <div class="step__content">
+            <h3 class="headline-sm">Define tus Objetivos</h3>
+            <p class="body-lg">Dinos qué quieres optimizar — ingresos, retención, costes, riesgo. El motor se calibra en torno a tus metas.</p>
+          </div>
+        </div>
+
+        <div class="step reveal">
+          <div class="step__number">03</div>
+          <div class="step__content">
+            <h3 class="headline-sm">La Inteligencia Actúa</h3>
+            <p class="body-lg">Los modelos corren continuamente. Las anomalías afloran. Las oportunidades se aprovechan — de forma automática y a escala.</p>
+          </div>
+        </div>
+
+        <div class="step reveal">
+          <div class="step__number">04</div>
+          <div class="step__content">
+            <h3 class="headline-sm">Mide e Itera</h3>
+            <p class="body-lg">Un sistema de bucle cerrado mide el impacto real de cada decisión y reentena tus modelos de forma continua.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dashboard Mock -->
+      <div class="dashboard-mock reveal" aria-hidden="true">
+        <div class="mock-topbar">
+          <div class="mock-dot mock-dot--red"></div>
+          <div class="mock-dot mock-dot--yellow"></div>
+          <div class="mock-dot mock-dot--green"></div>
+          <span class="label-sm" style="margin-left: 0.5rem; color: var(--primary);">Lyzed — Consola de Inteligencia</span>
+        </div>
+        <div class="mock-rows">
+          <div class="mock-row" style="width: 85%;"></div>
+          <div class="mock-row" style="width: 62%;"></div>
+          <div class="mock-row" style="width: 75%;"></div>
+        </div>
+        <div class="mock-chart">
+          <div class="mock-bar" style="height:40%;"></div>
+          <div class="mock-bar" style="height:70%;"></div>
+          <div class="mock-bar" style="height:55%;"></div>
+          <div class="mock-bar" style="height:85%;"></div>
+          <div class="mock-bar" style="height:65%;"></div>
+          <div class="mock-bar" style="height:90%; background: linear-gradient(to top, var(--primary), rgba(179,197,255,0.5));"></div>
+        </div>
+        <div class="ai-pulse-wrapper">
+          <span class="ai-pulse-label">Inferencia en curso…</span>
+          <div class="ai-pulse" style="max-width: 100%;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIALS
+       ============================================================ -->
+  <section class="section" id="testimonials" aria-label="Testimonios">
+    <div class="section__header reveal">
+      <span class="label-sm">Historias de Clientes</span>
+      <h2 class="headline-md">Las personas que eligieron<br>operar a velocidad de máquina.</h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <article class="testimonial-card reveal" id="testimonial-1">
+        <p class="testimonial-card__quote">
+          "Lyzed Lab redujo nuestro churn de clientes un 31% en el primer trimestre. Identificó las señales de riesgo sobre las que llevábamos años sentados sin saberlo."
+        </p>
+        <div class="testimonial-card__author">
+          <div class="author-avatar" style="background: rgba(1,44,122,0.6);">CM</div>
+          <div class="author-info">
+            <div class="author-info__name">Carolina M.</div>
+            <div class="author-info__role">VP de Crecimiento, Arcus Financial</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card reveal" id="testimonial-2">
+        <p class="testimonial-card__quote">
+          "La integración tardó menos de un día. En la segunda semana, el motor generaba recomendaciones de compra que superaban el análisis manual de todo nuestro equipo de datos."
+        </p>
+        <div class="testimonial-card__author">
+          <div class="author-avatar" style="background: rgba(30,10,80,0.8);">JH</div>
+          <div class="author-info">
+            <div class="author-info__name">James H.</div>
+            <div class="author-info__role">CTO, Meridian Supply Co.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card reveal" id="testimonial-3">
+        <p class="testimonial-card__quote">
+          "Ahora tomamos 10 veces más decisiones por hora sin aumentar el equipo. Lyzed no solo potencia a nuestro equipo — amplía lo que es posible para una empresa de nuestro tamaño."
+        </p>
+        <div class="testimonial-card__author">
+          <div class="author-avatar" style="background: rgba(10,40,60,0.8);">SR</div>
+          <div class="author-info">
+            <div class="author-info__name">Sofía R.</div>
+            <div class="author-info__role">CEO, Nexus Ventures</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA
+       ============================================================ -->
+  <section class="cta-section" id="contact" aria-label="Llamada a la acción">
+    <div class="cta-inner">
+      <div class="reveal">
+        <span class="label-sm" style="color: var(--primary);">Acceso Anticipado</span>
+        <h2 class="display-lg" style="margin-top: 1rem; text-align: center;">
+          ¿Listo para construir<br>tu ventaja competitiva?
+        </h2>
+      </div>
+      <p class="body-lg reveal" style="text-align: center; max-width: 520px;">
+        Únete a los operadores que redefinen lo posible. Déjanos tu email y nos pondremos en contacto en menos de un día hábil.
+      </p>
+      <form class="cta-input-group reveal" id="cta-form" aria-label="Registro de acceso anticipado" onsubmit="handleSubmit(event)">
+        <input
+          id="cta-email"
+          type="email"
+          class="input-field"
+          placeholder="tu@empresa.com"
+          required
+          aria-label="Tu dirección de email"
+        />
+        <button type="submit" class="btn btn--primary" id="cta-submit">Solicitar Acceso</button>
+      </form>
+      <p id="form-success" class="label-sm" style="color: var(--primary); display: none; margin-top: -1rem;">
+        ✓ Ya estás en la lista. Nos pondremos en contacto pronto.
+      </p>
+      <div class="ai-pulse reveal" style="max-width: 360px;" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" aria-label="Pie de página">
+    <div class="footer-inner">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo" aria-label="Lyzed Lab inicio">
+          <span class="nav__logo-dot"></span>
+          Lyzed Lab
+        </a>
+        <p>Infraestructura de inteligencia para las empresas que tienen intención de ganar.</p>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Producto</p>
+        <ul class="footer__links">
+          <li><a href="#features">Características</a></li>
+          <li><a href="#how-it-works">Cómo Funciona</a></li>
+          <li><a href="#results">Resultados</a></li>
+          <li><a href="#contact">Precios</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Empresa</p>
+        <ul class="footer__links">
+          <li><a href="#">Nosotros</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Trabaja con Nosotros</a></li>
+          <li><a href="#">Prensa</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Legal</p>
+        <ul class="footer__links">
+          <li><a href="#">Política de Privacidad</a></li>
+          <li><a href="#">Términos de Servicio</a></li>
+          <li><a href="#">Seguridad</a></li>
+          <li><a href="#">Política de Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom-line"></div>
+
+    <div class="footer__bottom">
+      <span class="label-sm">© 2025 Lyzed Lab. Todos los derechos reservados.</span>
+      <div style="display:flex; gap: 1.5rem;">
+        <a href="#" class="label-sm" style="color: var(--on-surface-variant); transition: color 0.25s;">Twitter / X</a>
+        <a href="#" class="label-sm" style="color: var(--on-surface-variant); transition: color 0.25s;">LinkedIn</a>
+        <a href="#" class="label-sm" style="color: var(--on-surface-variant); transition: color 0.25s;">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       JAVASCRIPT — Scroll Reveal + Form
+       ============================================================ -->
+  <script>
+    // Scroll Reveal
+    const revealEls = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry, i) => {
+          if (entry.isIntersecting) {
+            setTimeout(() => {
+              entry.target.classList.add('visible');
+            }, i * 80);
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    revealEls.forEach(el => observer.observe(el));
+
+    // Form submit
+    function handleSubmit(e) {
+      e.preventDefault();
+      const form = document.getElementById('cta-form');
+      const success = document.getElementById('form-success');
+      form.style.display = 'none';
+      success.style.display = 'block';
+    }
+
+    // Animated stat counters
+    function animateCounter(el, target, suffix) {
+      let start = 0;
+      const duration = 1800;
+      const step = (timestamp) => {
+        if (!start) start = timestamp;
+        const progress = Math.min((timestamp - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = Math.round(eased * target) + suffix;
+        if (progress < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    }
+
+    const statObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const target = parseInt(entry.target.dataset.target);
+          const text = entry.target.textContent;
+          const suffix = text.includes('%') ? '%' : text.includes('ms') ? 'ms' : '';
+          animateCounter(entry.target, target, suffix);
+          statObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    document.querySelectorAll('[data-target]').forEach(el => statObserver.observe(el));
+  </script>
+
+</body>
+</html>
